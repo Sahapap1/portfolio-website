@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkBlue: #000319;
+  --color-pupple-light: #CBACF9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer components {
+  .social-icon {
+    @apply w-11 h-11 sm:w-12 sm:h-12 rounded-xl border border-white/10 bg-[#151932] transition-all duration-300 hover:border-purple-400/40 hover:bg-[#1a1f3d] hover:scale-110 hover:shadow-lg hover:shadow-purple-500/10;
+  }
+
+  .tech {
+    @apply bg-[#151932] border border-white/10 rounded-xl py-2.5 sm:py-3 text-center text-white text-xs sm:text-sm font-medium transition-all duration-300 hover:border-purple-400/40 hover:bg-[#1a1f3d] hover:scale-[1.03] hover:shadow-md hover:shadow-purple-500/5;
+  }
+}
